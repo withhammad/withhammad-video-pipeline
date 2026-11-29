@@ -7177,6 +7177,38 @@
       "posted_via": "Meta Business Suite reel composer, Page With Hammad AI only, no-music cut, custom cover",
       "note": "reel id not shown in the scheduled list; seen in Business Suite Scheduled 28 Nov; no AI label toggle in Business Suite",
       "scheduled_at": "2026-11-28T14:07:03Z"
+    },
+    {
+      "id": "in-821164afb6b1",
+      "job": "821164afb6b1",
+      "platform": "instagram",
+      "keyword": "BRUSH",
+      "title": "Claude Code Animation: Hand-Drawn, No Video Model (Free Kit)",
+      "resource_url": "https://withhammad.com/resources/claude-code-hand-drawn-animations",
+      "slot_utc": "2026-11-29T09:00:00Z",
+      "local": "2026-11-29 13:00 GST",
+      "status": "posted",
+      "url": "https://www.instagram.com/reel/DgUbbr6OGUh/",
+      "plan": "posting-week-2026-11-26",
+      "sound": "Pataka (Kulwinder Sohi, Husan Galwatti, Gaiphy), Audio API, audio 10 / video 100",
+      "posted_via": "Instagram API on @with.hammad: Trial Reel (SS_PERFORMANCE), Collab invite @withhammad.ai, no-music cut",
+      "note": "@hammadagentic.ai is rejected by the API as a collaborator (invalid user id, 26 Nov)",
+      "posted_at": "2026-11-29T09:00:32Z"
+    },
+    {
+      "id": "li-821164afb6b1",
+      "job": "821164afb6b1",
+      "platform": "linkedin",
+      "keyword": "BRUSH",
+      "title": "Claude Code Animation: Hand-Drawn, No Video Model (Free Kit)",
+      "resource_url": "https://withhammad.com/resources/claude-code-hand-drawn-animations",
+      "slot_utc": "2026-11-29T09:00:00Z",
+      "local": "2026-11-29 13:00 GST",
+      "status": "posted",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532730669463117824/",
+      "plan": "posting-week-2026-11-26",
+      "posted_via": "LinkedIn API, final.mp4 with own music, 10-3-1 copy",
+      "posted_at": "2026-11-29T09:02:23Z"
     }
   ]
 }
