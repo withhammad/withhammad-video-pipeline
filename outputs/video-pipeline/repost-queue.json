@@ -5174,8 +5174,8 @@
       "id": "li-d24ed130c3d9",
       "job": "d24ed130c3d9",
       "platform": "linkedin",
-      "slot_utc": "2026-11-14T10:00:00Z",
-      "local": "2026-11-14 14:00 GST",
+      "slot_utc": "2026-11-29T13:00:00Z",
+      "local": "2026-11-29 17:00 GST",
       "keyword": "AGENT",
       "title": "Dubai's Create AI Agents Championship: $150,000 per winning AI agent, how to enter",
       "caption": "Dubai AI Agents Championship registration is open: a USD 150,000 grant for each of 4 winning AI agents. Free, worldwide, no technical background needed.\nHow to register: https://withhammad.com/resources/dubai-ai-agents-championship\n\nThe Create AI Agents Championship is run by the Dubai Chamber of Digital Economy and was launched on 7 Oct 2026 by H.H. Sheikh Hamdan bin Mohammed, Crown Prince of Dubai. The brief: pick a real problem and build an AI agent that solves it.\n\nPer the official page (checked 1 Nov 2026):\n- 4 categories: Societal, Personal, Business, Youth (lead applicant under 21)\n- USD 150,000 grant per category winner\n- One winner is also named Dubai AI Agent of the Year, with extra funding\n- USD 750,000 in grants in total\n- Free, worldwide, no minimum age, solo or teams of up to 6\n- Registration closes January 2027 (exact day not published yet)\n\nFine print: you submit a prototype, a pitch deck and a demo video. Winners need a Dubai trade licence to receive the prize, and finalists attend the Grand Final in Dubai.\n\nFor UAE founders and marketers, the Business category is the natural fit: AI agents for business that chase invoices, screen tenders or resolve support tickets end to end.\n\nMy guide (registration steps, category picker, 10-question idea checklist): https://withhammad.com/resources/dubai-ai-agents-championship\n\nAI avatar of me. Not affiliated with Dubai Chamber.\n\nWhich category would you enter: Societal, Personal, Business or Youth?\n\n#AIAgents #Dubai #AgenticAI",
@@ -5184,8 +5184,11 @@
       "collaborators": null,
       "status": "failed",
       "moved_from": "2026-11-12 09:00 GST",
-      "note": "moved 2026-11-07 to make room for the owner-approved new reels",
-      "error": "LinkedIn upload_part 1/6 did not complete: PUT https://www.linkedin.com/dms-uploads/mp/v2/D4D10AQElh-fe5lWe5A/uploadedVideo/B4DaHZgs2HIcAA-?<redacted> (ReadError: [Errno 54] Connection reset by peer)"
+      "note": "LinkedIn API post failed, see posting-week/daemon.log",
+      "error": "LinkedIn upload_part 1/6 did not complete: PUT https://www.linkedin.com/dms-uploads/mp/v2/D4D10AQElh-fe5lWe5A/uploadedVideo/B4DaHZgs2HIcAA-?<redacted> (ReadError: [Errno 54] Connection reset by peer)",
+      "url": null,
+      "plan": "posting-week-2026-11-26",
+      "updated_at": "2026-11-29T14:52:21Z"
     },
     {
       "id": "fa-d24ed130c3d9",
