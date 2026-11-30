@@ -2,6 +2,7 @@ import React from 'react';
 import {Composition, Still, registerRoot, staticFile, continueRender, delayRender} from 'remotion';
 import {loadFont} from '@remotion/fonts';
 import {S1, S2, S3, S4, S5, S6} from './Slides';
+import {REEL_FRAMES, Reel, ReelCover} from './Reel';
 // Public dir: studio/.local/jobs/post-DgVUeZ2EXYq/public (fonts/, clips, cover.png, Zelva thumbnails).
 const h = delayRender('fonts');
 Promise.all([
@@ -22,4 +23,6 @@ registerRoot(() => <>
   <Composition id="TOON2S" component={S2} {...V}/>
   <Composition id="TOON4S" component={S4} {...V}/>
   <Composition id="TOON5S" component={S5} {...V}/>
+  <Composition id="TOONREEL" component={Reel} fps={30} width={1080} height={1920} durationInFrames={REEL_FRAMES}/>
+  <Still id="TOONCOVER" component={ReelCover} width={1080} height={1920}/>
 </>);
