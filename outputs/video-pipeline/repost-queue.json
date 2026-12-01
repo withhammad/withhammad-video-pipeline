@@ -7344,6 +7344,38 @@
       "plan": "posting-week-2026-11-26",
       "note": "LinkedIn API post failed, see posting-week/daemon.log",
       "updated_at": "2026-12-01T09:03:02Z"
+    },
+    {
+      "id": "in-442c9f68fb5e",
+      "job": "442c9f68fb5e",
+      "platform": "instagram",
+      "keyword": "XTOOL",
+      "title": "Build iPhone Apps Without a Mac: Claude + xtool (Free Tool)",
+      "resource_url": "https://withhammad.com/resources/xtool-iphone-apps-without-a-mac",
+      "slot_utc": "2026-12-01T15:00:00Z",
+      "local": "2026-12-01 19:00 GST",
+      "status": "posted",
+      "url": "https://www.instagram.com/reel/DgaOF4LxTwm/",
+      "plan": "posting-week-2026-11-26",
+      "sound": "Daddy Cool - KING Version (From “KING”) (Sachin-Jigar, Boney M., Arijit Singh, Shilpa Rao, Kumaar), Audio API, audio 10 / video 100",
+      "posted_via": "Instagram API on @with.hammad: Trial Reel (SS_PERFORMANCE), Collab invite @withhammad.ai, no-music cut",
+      "note": "@hammadagentic.ai is rejected by the API as a collaborator (invalid user id, 26 Nov)",
+      "posted_at": "2026-12-01T15:00:29Z"
+    },
+    {
+      "id": "li-442c9f68fb5e",
+      "job": "442c9f68fb5e",
+      "platform": "linkedin",
+      "keyword": "XTOOL",
+      "title": "Build iPhone Apps Without a Mac: Claude + xtool (Free Tool)",
+      "resource_url": "https://withhammad.com/resources/xtool-iphone-apps-without-a-mac",
+      "slot_utc": "2026-12-01T15:00:00Z",
+      "local": "2026-12-01 19:00 GST",
+      "status": "posted",
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533545828804681728/",
+      "plan": "posting-week-2026-11-26",
+      "posted_via": "LinkedIn API, final.mp4 with own music, 10-3-1 copy",
+      "posted_at": "2026-12-01T15:01:32Z"
     }
   ]
 }
