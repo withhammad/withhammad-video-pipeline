@@ -81,11 +81,14 @@ def main():
     for s in SL['sections']:
         if only and s['idx'] not in only:
             continue
-        wav = J / f"voice/chatterbox/s{s['idx']:02d}.wav"
+        wav = J / f"voice/chatterbox/s{s['idx']:02d}_fit.wav"      # fitted to the reference length (fit_vo.py)
+        tail = 0.0
+        if not wav.exists():
+            wav, tail = J / f"voice/chatterbox/s{s['idx']:02d}.wav", TAIL
         if not wav.exists():
             print(f"s{s['idx']:02d}: no voice yet"); continue
         starts, total = shot_starts(model, wav, s['shots'])
-        ends = starts[1:] + [total + TAIL]
+        ends = starts[1:] + [total + tail]
         frames = [round(e * FPS) - round(b * FPS) for b, e in zip(starts, ends)]
         args = ['ffmpeg', '-v', 'error', '-y']; filt = []
         for i, (sh, need) in enumerate(zip(s['shots'], frames)):
