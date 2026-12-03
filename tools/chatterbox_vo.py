@@ -12,7 +12,7 @@ import argparse, json, re, sys, time
 from pathlib import Path
 
 DEFAULT_REF = Path.home() / 'tools/chatterbox/ref_hammad_referral_v4.wav'
-TEXT_KEYS = ('heygenText', 'heygen_text', 'tagged_text', 'text')
+TEXT_KEYS = ('spoken_text', 'heygenText', 'heygen_text', 'tagged_text', 'text')
 GAP = 0.16          # pause between chunks, seconds
 MAX_CHARS = 220     # Chatterbox keeps its prosody best on short chunks
 
@@ -51,12 +51,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('job'); ap.add_argument('--only'); ap.add_argument('--ref', default=str(DEFAULT_REF))
     ap.add_argument('--exaggeration', type=float, default=0.7); ap.add_argument('--cfg', type=float, default=0.4)
+    ap.add_argument('--expanded', action='store_true', help='read expand/sections.json (reference-length script), write voice/chatterbox_full/')
     a = ap.parse_args()
     job = Path(a.job); vs = json.load(open(job / 'voice/sections.json'))
     pron = vs.get('pronunciation') or {}
     if not isinstance(pron, dict):      # list form = already spelled out in heygenText
         pron = {}
-    out = job / 'voice/chatterbox'; out.mkdir(parents=True, exist_ok=True)
+    out = job / 'voice/chatterbox'
+    if a.expanded:
+        vs = json.load(open(job / 'expand/sections.json')); out = job / 'voice/chatterbox_full'
+    out.mkdir(parents=True, exist_ok=True)
     only = {int(x) for x in a.only.split(',')} if a.only else None
 
     import torch, torchaudio as ta

@@ -25,8 +25,9 @@ def load(f):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('job'); ap.add_argument('--only'); a = ap.parse_args()
-    d = Path(a.job) / 'voice/chatterbox'; rep = json.load(open(d / 'report.json'))
+    ap = argparse.ArgumentParser(); ap.add_argument('job'); ap.add_argument('--only'); ap.add_argument('--dir', default='voice/chatterbox')
+    a = ap.parse_args()
+    d = Path(a.job) / a.dir; rep = json.load(open(d / 'report.json'))
     only = {x for x in a.only.split(',')} if a.only else None
     m = WhisperModel('small.en', compute_type='int8'); res = {}
     for k, r in sorted(rep.items(), key=lambda kv: int(kv[0])):
