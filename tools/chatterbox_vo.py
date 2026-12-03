@@ -78,9 +78,20 @@ def main():
             continue
         text = spoken(sec, pron); t0 = time.time(); parts = []
         for c in chunks(text):
-            torch.manual_seed(1234)
-            w = model.generate(c, audio_prompt_path=a.ref, exaggeration=a.exaggeration, cfg_weight=a.cfg)
-            parts += [w, torch.zeros(1, int(model.sr * GAP))]
+            for attempt in range(3):              # GPU memory is shared with Blender/renders: free and retry on OOM
+                try:
+                    torch.manual_seed(1234)
+                    w = model.generate(c, audio_prompt_path=a.ref, exaggeration=a.exaggeration, cfg_weight=a.cfg)
+                    break
+                except RuntimeError as e:
+                    if 'out of memory' not in str(e) or attempt == 2:
+                        raise
+                    if dev == 'mps':
+                        torch.mps.empty_cache()
+                    time.sleep(60)
+            if dev == 'mps':
+                torch.mps.empty_cache()
+            parts += [w.cpu(), torch.zeros(1, int(model.sr * GAP))]
         wav = torch.cat(parts[:-1], 1)
         ta.save(str(f), wav, model.sr)
         target = sec.get('target_sec') or sec.get('targetSec') or sec.get('target_seconds')
