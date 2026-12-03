@@ -72,19 +72,28 @@ def shot_starts(model, wav, shots):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('job'); ap.add_argument('--only'); a = ap.parse_args()
-    J = Path(a.job); B = J / 'final/build'
+    ap = argparse.ArgumentParser(); ap.add_argument('job'); ap.add_argument('--only')
+    ap.add_argument('--expanded', action='store_true',
+                    help='reference-length script: shots from expand/sections.json (+ expand/clips_new.json), '
+                         'voice from voice/chatterbox_full, output to final/build_full')
+    a = ap.parse_args()
+    J = Path(a.job); B = J / ('final/build_full' if a.expanded else 'final/build'); B.mkdir(parents=True, exist_ok=True)
     clips = {c['id']: c for c in json.load(open(J / 'qa/clips.json'))}
-    SL = json.load(open(J / 'shotlist.json'))
+    vdir = J / 'voice/chatterbox'
+    if a.expanded:
+        clips.update({c['id']: c for c in json.load(open(J / 'expand/clips_new.json'))})
+        SL = json.load(open(J / 'expand/sections.json')); vdir = J / 'voice/chatterbox_full'
+    else:
+        SL = json.load(open(J / 'shotlist.json'))
     only = {int(x) for x in a.only.split(',')} if a.only else None
     model = WhisperModel('small.en', compute_type='int8')
     for s in SL['sections']:
         if only and s['idx'] not in only:
             continue
-        wav = J / f"voice/chatterbox/s{s['idx']:02d}_fit.wav"      # fitted to the reference length (fit_vo.py)
+        wav = vdir / f"s{s['idx']:02d}_fit.wav"      # fitted to the reference length (fit_vo.py)
         tail = 0.0
         if not wav.exists():
-            wav, tail = J / f"voice/chatterbox/s{s['idx']:02d}.wav", TAIL
+            wav, tail = vdir / f"s{s['idx']:02d}.wav", TAIL
         if not wav.exists():
             print(f"s{s['idx']:02d}: no voice yet"); continue
         starts, total = shot_starts(model, wav, s['shots'])
