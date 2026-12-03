@@ -9,4 +9,4 @@ const composition = await selectComposition({serveUrl, id});
 if (mode === 'stills') { fs.mkdirSync(out, {recursive: true});
   for (const t of ts.split(',').map(Number)) await renderStill({serveUrl, composition, output: path.join(out, `${id}_t${String(t.toFixed(1)).padStart(5, '0')}.jpg`), imageFormat: 'jpeg', jpegQuality: 85, frame: Math.round(t * 30)});
   console.log('stills'); }
-else { await renderMedia({serveUrl, composition, codec: 'h264', outputLocation: out, crf: 18, pixelFormat: 'yuv420p', colorSpace: 'bt709', concurrency: 4}); console.log('rendered', out); }
+else { await renderMedia({serveUrl, composition, codec: 'h264', outputLocation: out, crf: 18, pixelFormat: 'yuv420p', colorSpace: 'bt709', concurrency: 4, scale: Number(process.env.SCALE || 1)}); console.log('rendered', out); }
