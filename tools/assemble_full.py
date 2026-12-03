@@ -2,9 +2,9 @@
 section, the synced section (picture + voice), the end card; voice loudness to -14 LUFS / -1.5 dBTP; YouTube chapters
 from the real durations.
 
-Usage: python3 tools/assemble_full.py <job dir>
+Usage: python3 tools/assemble_full.py <job dir> [--src build_host]   (sections from final/<src>, default build_full)
 Needs final/build_full/sec_NN_sync.mp4, final/build/card_sNN.mp4 + endcard.mp4, final/src/chapters.json
-({before_section, title?}), expand/sections.json. Writes final/master_full_1080p.mp4 and final/chapters_full.txt.
+({before_section, title?, chapter?, card?}; card: false = chapter mark only, no card), expand/sections.json. Writes final/master_full_1080p.mp4 and final/chapters_full.txt.
 """
 import json, subprocess, sys
 from pathlib import Path
@@ -36,7 +36,8 @@ def ts(sec):
 
 
 def main():
-    J = Path(sys.argv[1]).resolve(); BF = J / 'final/build_full'; B = J / 'final/build'; P = BF / 'parts'
+    J = Path(sys.argv[1]).resolve(); BF = J / 'final/build_full'; B = J / 'final/build'
+    SRC = J / 'final' / (sys.argv[sys.argv.index('--src') + 1] if '--src' in sys.argv else 'build_full'); P = SRC / 'parts'
     P.mkdir(exist_ok=True)
     secs = json.load(open(J / 'expand/sections.json'))['sections']
     CH = {c['before_section']: c for c in json.load(open(J / 'final/src/chapters.json'))}
@@ -44,13 +45,14 @@ def main():
     for s in secs:
         i = s['idx']
         if i in CH:
-            card = P / f'card_s{i:02d}.mp4'; with_silence(B / f'card_s{i:02d}.mp4', card); order.append(card)
-            chapters.append((t, CH[i].get('title') or s['title'])); t += dur(card)
+            chapters.append((t, CH[i].get('chapter') or CH[i].get('title') or s['title']))
+            if CH[i].get('card', True):
+                card = P / f'card_s{i:02d}.mp4'; with_silence(B / f'card_s{i:02d}.mp4', card); order.append(card); t += dur(card)
         elif i == 1:
             old = J / 'final/chapters.txt'      # the first chapter has no card: reuse its title from the earlier cut
             first = old.read_text().splitlines()[0].split(' ', 1)[1] if old.exists() else s['title']
             chapters.append((0.0, first))
-        part = P / f'sec_{i:02d}.mp4'; norm_section(BF / f'sec_{i:02d}_sync.mp4', part); order.append(part)
+        part = P / f'sec_{i:02d}.mp4'; norm_section(SRC / f'sec_{i:02d}_sync.mp4', part); order.append(part)
         t += dur(part)
     end = P / 'endcard.mp4'; with_silence(B / 'endcard.mp4', end); order.append(end)
     (BF / 'concat.txt').write_text(''.join(f"file '{p}'\n" for p in order))
