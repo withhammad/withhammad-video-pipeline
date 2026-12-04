@@ -9,4 +9,5 @@ for w in $V/s[0-9][0-9]_fit.wav; do
   $R/studio/heavy.sh /Applications/Blender.app/Contents/MacOS/Blender --background $A/avatar_v2.blend --python $A/render_talk_v3.py -- \
     --audio $w --start 0 --end $d --out $O/sec_$i.mp4 --percent 50 --samples 16 --gestures $g --seed $((10#$i+3)) > $O/sec_$i.log 2>&1
   echo "${J:t} sec $i exit $? ${d}s in $(( $(date +%s)-t ))s"
+  sleep 40   # let other sessions' heavy jobs (they poll the lock every 15 s) take a turn between sections
 done
