@@ -4,6 +4,8 @@
 > its `README.md` and `PIPELINE.md`. Claude's skills were copied into `~/.codex/skills`. Claude's
 > scheduled tasks are still on until the owner says which side runs them; don't duplicate them.
 
+> **Long-form series, 7 December 2026.** For the two YouTube roadmap references and the subsequent Python and AI agents playlist, Hammad wants a photoreal talking presenter based on his own face, speaking in his approved voice. Match each reference’s tools and teaching sequence with original, executed editor demos, screen recordings and explanatory animations. Use the real-face presenter for the opening and return to him for explanations. Verify his likeness against the approved portrait and check lip-sync on the actual recorded words before applying the look throughout the series.
+
 > **Owner correction, 11 November 2026:** Transfer all work back to Claude Code's existing **Pipe Line Master** session, use **Fable 5.2**, stay in `/Users/hammad/withhammad-video-pipeline`, and continue pending videos from the saved state. Current handover: `docs/HANDOVER_CLAUDE.md`. Codex's six pipeline automations are paused; launchd posting and the website webhook remain running. This supersedes earlier statements that Claude is retired.
 
 # Handover to Codex (2026-11-07, from the Claude Code "Pipe Line Master" session)
