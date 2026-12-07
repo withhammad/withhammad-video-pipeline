@@ -6,6 +6,8 @@
 
 > **Long-form series, 7 December 2026.** For the two YouTube roadmap references and the subsequent Python and AI agents playlist, Hammad wants a photoreal talking presenter based on his own face, speaking in his approved voice. Match each reference’s tools and teaching sequence with original, executed editor demos, screen recordings and explanatory animations. Use the real-face presenter for the opening and return to him for explanations. Verify his likeness against the approved portrait and check lip-sync on the actual recorded words before applying the look throughout the series.
 
+> **Presenter lip-sync, 7 December 2026.** Hammad rejected the long-form avatar’s mouth movement. For new presenter dialogue, use an original take of those words or drive the face with the exact final narration waveform at its natural pace. Retiming a different performance to word boundaries failed his review. Check closures, releases and pauses in the rendered clip against the original audio. Show the corrected opening for review before applying the method across the playlist.
+
 > **Owner correction, 11 November 2026:** Transfer all work back to Claude Code's existing **Pipe Line Master** session, use **Fable 5.2**, stay in `/Users/hammad/withhammad-video-pipeline`, and continue pending videos from the saved state. Current handover: `docs/HANDOVER_CLAUDE.md`. Codex's six pipeline automations are paused; launchd posting and the website webhook remain running. This supersedes earlier statements that Claude is retired.
 
 # Handover to Codex (2026-11-07, from the Claude Code "Pipe Line Master" session)
