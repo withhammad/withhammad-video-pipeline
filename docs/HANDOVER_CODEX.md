@@ -1,3 +1,9 @@
+> **Owner instruction, 7 December 2026:** hand all of Claude Code's work to Codex again. The
+> private handover (memory, skills, scheduled jobs, work in flight, how videos are made) is in
+> `~/.codex/handover/claude-2026-12-07/` on the owner's Mac, outside this public repo; start with
+> its `README.md` and `PIPELINE.md`. Claude's skills were copied into `~/.codex/skills`. Claude's
+> scheduled tasks are still on until the owner says which side runs them; don't duplicate them.
+
 > **Owner correction, 11 November 2026:** Transfer all work back to Claude Code's existing **Pipe Line Master** session, use **Fable 5.2**, stay in `/Users/hammad/withhammad-video-pipeline`, and continue pending videos from the saved state. Current handover: `docs/HANDOVER_CLAUDE.md`. Codex's six pipeline automations are paused; launchd posting and the website webhook remain running. This supersedes earlier statements that Claude is retired.
 
 # Handover to Codex (2026-11-07, from the Claude Code "Pipe Line Master" session)

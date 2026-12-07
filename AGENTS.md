@@ -1,3 +1,4 @@
+> **Owner handover, 7 December 2026:** all of Claude Code's work goes to **Codex**. Start with `docs/HANDOVER_CODEX.md` (top note) and the private bundle it points to (`~/.codex/handover/claude-2026-12-07/`, never commit it). This supersedes the 11 November note below.
 > **Owner handover, 11 November 2026:** Claude Code's existing **Pipe Line Master** session now owns this pipeline, using **Fable 5.2**, in this same folder. Start with `docs/HANDOVER_CLAUDE.md`. Codex's six pipeline automations are paused; keep the independent launchd poster and website webhook running. This supersedes the earlier Codex-only ownership instruction.
 > Historical editorial rules: read `docs/CODEX_MASTER_PROMPT.md` and `docs/HANDOVER_CODEX.md` after the new handover; current approvals/receipts and newer owner corrections take precedence.
 > **Handover 2026-11-07:** the current state, standing owner rules and how posting works are in `docs/HANDOVER_CODEX.md`. Read it after this file.
