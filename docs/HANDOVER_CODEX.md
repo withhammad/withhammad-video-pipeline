@@ -1,3 +1,5 @@
+> **Playlist correction, 11 December 2026.** Deliver each numbered episode as a full walkthrough that covers its reference chapters at comparable depth and runtime. For episode 3 the reference is 46:44. The earlier 4:30 export is an overview. Open with Hammad's approved talking avatar and use his local Chatterbox narration over real editor demos. Give him the full MP4 in Downloads, then continue directly to episode 4. This instruction concerns production and private review.
+
 > **Owner instruction, 7 December 2026:** hand all of Claude Code's work to Codex again. The
 > private handover (memory, skills, scheduled jobs, work in flight, how videos are made) is in
 > `~/.codex/handover/claude-2026-12-07/` on the owner's Mac, outside this public repo; start with
