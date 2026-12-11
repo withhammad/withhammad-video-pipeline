@@ -56,6 +56,7 @@ export type GlowJob = {job: string; date: string; title: string; cover: GlowCove
 const c = (line1: string, line2: string, leftLogo: GlowLogo, rightLogo: GlowLogo): GlowCoverProps => ({variant: 'glow', line1, line2, leftLogo, rightLogo});
 
 export const glowJobs: GlowJob[] = [
+  {job: 'gitex20-21-flying-taxi', date: 'awaiting approval', title: 'GITEX 2026 short 21-flying-taxi', cover: c("Dubai's Flying", 'Taxi Is Here', {src: g('gitex-airtaxi.png'), bg: DARK, glow: '#D4FF5A', fit: 1}, {src: g('gitex-dog.png'), bg: DARK, glow: '#D4FF5A', fit: 1})},
   {job: 'gitex20-01-hold-my-karak', date: 'awaiting approval', title: 'GITEX 2026 short 01-hold-my-karak', cover: c("AI Won't Take", 'Our Jobs?', {src: g('gitex-robot-face.png'), bg: DARK, glow: '#D4FF5A', fit: 1}, LOGO.chatgpt)},
   {job: 'gitex20-02-which-job-first', date: 'awaiting approval', title: 'GITEX 2026 short 02-which-job-first', cover: c('Which Job Goes', 'First?', {src: g('gitex-boxing.png'), bg: DARK, glow: '#D4FF5A', fit: 1}, LOGO.chatgpt)},
   {job: 'gitex20-03-rate-the-robots', date: 'awaiting approval', title: 'GITEX 2026 short 03-rate-the-robots', cover: c('I Rated Every', 'GITEX Robot', {src: g('gitex-boxing.png'), bg: DARK, glow: '#D4FF5A', fit: 1}, {src: g('gitex-dog.png'), bg: DARK, glow: '#D4FF5A', fit: 1})},
