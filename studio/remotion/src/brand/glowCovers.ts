@@ -56,6 +56,13 @@ export type GlowJob = {job: string; date: string; title: string; cover: GlowCove
 const c = (line1: string, line2: string, leftLogo: GlowLogo, rightLogo: GlowLogo): GlowCoverProps => ({variant: 'glow', line1, line2, leftLogo, rightLogo});
 
 export const glowJobs: GlowJob[] = [
+  {job: 'dr20-cowork', date: 'awaiting approval', title: 'Budget for an AI coworker: 10 tools, prices checked Dec 2026', cover: c('AI Coworker', 'For $20 A Month', LOGO.claude, LOGO.chatgpt)},
+  {job: 'dr20-coding-agents', date: 'awaiting approval', title: 'Budget for an AI coding agent: 12 tools, prices checked Dec 2026', cover: c('Coding Agents', 'From $8 A Month', LOGO.chatgpt, LOGO.claude)},
+  {job: 'dr20-hermes-agent', date: 'awaiting approval', title: 'Budget for a Hermes Agent: 7 tools, prices checked Dec 2026', cover: c('Hermes Agent', 'For $12 A Month', {text: '24/7', color: '#D4FF5A', bg: DARK, glow: '#D4FF5A'}, LOGO.claude)},
+  {job: 'vlog-ai-engineer-dubai', date: 'awaiting approval', title: 'Day in the life of an AI engineer in Dubai (GITEX 2026)', cover: c('AI Engineer', 'Day In Dubai', {src: g('gitex-robot-face.png'), bg: DARK, glow: '#D4FF5A', fit: 1}, LOGO.nvidia)},
+  {job: 'gitex-hold-my-karak', date: 'awaiting approval', title: "GITEX 2026: AI won't take our jobs? Hold my karak", cover: c("AI Won't Take", 'Our Jobs?', {src: g('gitex-robot-face.png'), bg: DARK, glow: '#D4FF5A', fit: 1}, LOGO.chatgpt)},
+  {job: 'expand-northstar-2026', date: 'awaiting approval', title: 'GITEX + Expand North Star 2026 recap: a robot with a human face', cover: c('This Robot Has', 'A Human Face', {src: g('gitex-robot-face.png'), bg: DARK, glow: '#D4FF5A', fit: 1}, LOGO.nvidia)},
+  {job: 'dr20-claude-code', date: 'awaiting approval', title: 'Budget for a Claude Code setup: 7 tools, prices checked Dec 2026', cover: c('Claude Code', 'For $20 A Month', LOGO.claude, LOGO.github)},
   {job: 'anim-DfzyKKrMf', date: 'awaiting approval', title: 'Make animated story shorts with Claude for free: the open-source cartoon short skill (3D dialogue)', cover: c('Cartoon Shorts?', 'Claude Draws Them', LOGO.claude,
     {text: '🎬', color: '#FFFFFF', bg: 'linear-gradient(160deg, #FFB347 0%, #E8742A 100%)', glow: '#E8742A'})},
   {job: 'cert-0040c2b7', date: 'awaiting approval', title: 'Stop paying for Claude certification prep: the free official path, and who can book the $125 exam (3D dialogue)', cover: c('Claude Certified?', 'Prep Is Free', LOGO.claude,
