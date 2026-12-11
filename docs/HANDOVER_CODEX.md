@@ -1,3 +1,5 @@
+> **GITEX footage edits, 11 December 2026.** Each reel runs at least 45 seconds. Build each cut from moving shots of the exhibits. Omit still portraits and keep Hammad’s on-camera appearances brief. Use the shared “Which Job First” reel for pacing, with pans, pullbacks, zoom transitions and selective slow motion where the action benefits. Apply speed changes to the picture and preserve the approved soundtrack and narration at their original speed.
+
 > **Playlist correction, 11 December 2026.** Deliver each numbered episode as a full walkthrough that covers its reference chapters at comparable depth and runtime. For episode 3 the reference is 46:44. The earlier 4:30 export is an overview. Open with Hammad's approved talking avatar and use his local Chatterbox narration over real editor demos. Give him the full MP4 in Downloads, then continue directly to episode 4. This instruction concerns production and private review.
 
 > **Owner instruction, 7 December 2026:** hand all of Claude Code's work to Codex again. The
