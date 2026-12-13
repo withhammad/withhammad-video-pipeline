@@ -1,6 +1,15 @@
 # Profile SEO: steps only you can do in the apps (approved 2026-11-01)
 
-Copy-paste text is exact. Tick each line when done; I verify live afterwards.
+## Check on 13 December 2026
+
+Use these current profile details in place of the older drafts below.
+
+- [x] YouTube now has AI engineering copy in the main, English and Urdu descriptions. The public English intro has been checked. The TikTok profile link points to @withhammad.
+- [x] LinkedIn already shows the AI Engineer and Forward Deployed Engineer headline. Public visibility is on and Follow is the main button.
+- [x] The live TikTok bio covers AI engineering in Dubai, Claude Code, agents, robotics and the website. The account is public and comments are open to everyone.
+- [ ] On the connected phone, check TikTok Studio → More tools → Account check. Review any post-specific notices before taking action.
+
+## November 2026 checklist
 
 ## Instagram @withhammad.ai (app: Edit profile)
 - [ ] Name: `Claude Code & AI Agents for Marketers | Hammad Yousuf`
@@ -37,7 +46,7 @@ AI Engineer & AI Implementation Consultant, Dubai | Claude Code, AI Agents, RAG,
 
 ## YouTube
 - Description, keywords, trailer, sections, Urdu translation: done by API 2026-11-01
-- [ ] Studio → Customization → Profile → Name: `Hammad Yousuf | Claude Code & AI Agents`. Typed and Publish pressed 2026-11-01; YouTube asked "Verify that it's you" (your sign-in check), so it is not saved until you pass that and press Publish again
+- [x] Channel name verified live on 13 December 2026 as `Hammad Yousuf | Claude Code & AI Agents`.
 - [ ] Studio → Customization → Layout: add Spotlight (latest long video) and the Posts row; merge the 1-item "AI" playlist into Claude Code
 - [ ] Record a 45–60 s 16:9 channel trailer when convenient (the interim trailer is the lead-finder Short)
 

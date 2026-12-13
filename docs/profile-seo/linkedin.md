@@ -1,5 +1,11 @@
 # LinkedIn profile SEO: linkedin.com/in/withhammad
 
+## Profile check on 13 December 2026
+
+[Hammad Yousuf](https://www.linkedin.com/in/withhammad/) appeared in a signed-in LinkedIn people search for “Hammad Yousuf AI engineer Dubai”. This checks discovery from the owner's account. Ranking can vary by viewer.
+
+Keep the current headline focused on AI engineering, production integrations, RAG and Dubai. Marketing automation is an application of that work. The public profile, following and primary Follow button were already enabled. The older proposals below are historical.
+
 Research deliverable, 2026-11-01. Nothing on the profile was changed. Owner: Hammad Yousuf, Dubai. Audience: marketers,
 founders and creators using AI; recruiters and clients for AI implementation work. Posting: daily AI reels, carousels and
 text posts with a free guide on withhammad.com/resources/<slug>.

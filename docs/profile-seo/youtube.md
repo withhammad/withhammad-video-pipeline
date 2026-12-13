@@ -1,5 +1,13 @@
 # YouTube channel + Shorts SEO plan: @with.hammad
 
+## Profile check on 13 December 2026
+
+[Hammad Yousuf | Claude Code & AI Agents](https://www.youtube.com/@with.hammad) appeared as the first organic channel in a signed-in search for “Hammad Yousuf Claude Code AI agents”. Results can vary by viewer.
+
+The primary, English and Urdu descriptions now introduce Hammad as an AI engineer in Dubai. The separate translations had continued to show the older description after the main description changed. Check the viewer-facing About section after edits. Keep the TikTok link pointed at [@withhammad](https://www.tiktok.com/@withhammad). The guide link remains [Free AI guides](https://withhammad.com/resources).
+
+The November findings below describe the earlier profile and do not override this update.
+
 Research-only deliverable, 2026-11-01. Nothing on the channel was changed. Audit read via the
 YouTube Data API (channels.list, playlistItems.list, videos.list, playlists.list,
 channelSections.list; ~5 quota units, read-only, owner credentials from `studio/`).
