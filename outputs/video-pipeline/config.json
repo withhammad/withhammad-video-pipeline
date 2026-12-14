@@ -88,6 +88,15 @@
     }
   },
   "publishing": {
+    "instagram_native_reels": {
+      "publisher": "withhammadai",
+      "collaborators": [
+        "with.hammad",
+        "withhammad.ai"
+      ],
+      "profile_seen": "2026-12-14",
+      "verified_scope": "Native profile screen only. Verify both collaboration invitations in the reel editor before posting."
+    },
     "proposed_provider": "Direct platform APIs through Codex MCP",
     "connected": false,
     "destinations": [
