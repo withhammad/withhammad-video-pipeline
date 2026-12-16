@@ -28,9 +28,12 @@ is unchanged; these corrections apply to future videos.
 3. Use the user's selected HeyGen look (not the avatar group ID) and verified voice.
    Preserve per-video look choices. Load the HeyGen skill before tool execution.
    Persist returned job IDs immediately. Reconcile unknown outcomes before retrying.
-4. Record tutorials in the real applications using computer control. For code,
-   capture the edit, the terminal run and the resulting files or UI. Match each
-   action to the narration, protect private data and check readability. Use
+4. Open the real application and starter project on screen, check prerequisites
+   and demonstrate each step in order using computer control. For code, show
+   the file creation, edit, terminal run and resulting files or UI. Explain in
+   first person what you are doing, why and how to check each result while it
+   happens. Show the correction and rerun when relevant. Protect private data
+   and check readability. Use
    animation sparingly for clarification. Never animate a substitute demo.
    Use Remotion when the lesson benefits from supporting graphics or captions.
    Load its skill before implementation. Inspect the actual rendered output.
