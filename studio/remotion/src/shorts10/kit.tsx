@@ -66,4 +66,4 @@ export const Short: React.FC<{s: Spec; mix?: boolean}> = ({s, mix}) => { const t
   return <AbsoluteFill style={{background: s.bg[1]}}><Bg t={t} a={s.bg[0]} b={s.bg[1]} c={s.bg[2]} />
     <div style={{position: 'absolute', top: 150, left: 0, right: 0, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 30, letterSpacing: 7, color: '#ffffffb0'}}>WITHHAMMAD</div>
     <s.Scene t={t} /><Hook t={t} s={s} />
-    <Caps t={t} s={s} /><EndCard t={t} s={s} /><Audio src={staticFile(`shorts10/${s.id}${mix ? '_mix' : ''}.wav`)} /></AbsoluteFill>; };
+    <Caps t={t} s={s} /><EndCard t={t} s={s} />{s.words.length > 0 && <Audio src={staticFile(`shorts10/${s.id}${mix ? "_mix" : ""}.wav`)} />}</AbsoluteFill>; };
