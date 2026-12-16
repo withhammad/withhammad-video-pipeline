@@ -28,7 +28,11 @@ is unchanged; these corrections apply to future videos.
 3. Use the user's selected HeyGen look (not the avatar group ID) and verified voice.
    Preserve per-video look choices. Load the HeyGen skill before tool execution.
    Persist returned job IDs immediately. Reconcile unknown outcomes before retrying.
-4. Use Remotion when the lesson benefits from graphics, demonstrations or captions.
+4. Record tutorials in the real applications using computer control. For code,
+   capture the edit, the terminal run and the resulting files or UI. Match each
+   action to the narration, protect private data and check readability. Use
+   animation sparingly for clarification. Never animate a substitute demo.
+   Use Remotion when the lesson benefits from supporting graphics or captions.
    Load its skill before implementation. Inspect the actual rendered output.
    Then the cover: `python -m app.thumbnail build <job>` from studio/ (AGENTS.md daily
    routine step 4); the owner approves it with the video. A cover failure never blocks a post.
