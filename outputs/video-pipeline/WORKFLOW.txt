@@ -32,9 +32,11 @@ is unchanged; these corrections apply to future videos.
    and demonstrate each step in order using computer control. For code, show
    the file creation, edit, terminal run and resulting files or UI. Explain in
    first person what you are doing, why and how to check each result while it
-   happens. Show the correction and rerun when relevant. Protect private data
-   and check readability. Use
-   animation sparingly for clarification. Never animate a substitute demo.
+   happens. Keep the screen recording continuous through each action so viewers
+   can follow the pointer, typing and results as in a live class. Reserve still
+   screenshots for the companion guide or quality checks. Show the correction
+   and rerun when relevant. Protect private data and check readability.
+   Use animation sparingly for clarification. Never animate a substitute demo.
    Use Remotion when the lesson benefits from supporting graphics or captions.
    Load its skill before implementation. Inspect the actual rendered output.
    Then the cover: `python -m app.thumbnail build <job>` from studio/ (AGENTS.md daily
