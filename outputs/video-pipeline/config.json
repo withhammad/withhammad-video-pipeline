@@ -91,11 +91,13 @@
     "instagram_native_reels": {
       "publisher": null,
       "collaborators": [],
-      "status": "awaiting_verified_publisher",
+      "status": "profile_verified_release_pending",
+      "verified_profile": "aiby.hammad",
+      "profile_link": "https://withhammad.com/resources",
       "intended_collaborators": [
         "with.hammad"
       ],
-      "verified_scope": "Both previous smaller accounts were renamed on 2026-12-20. Verify the new AI profile and reply routing before release."
+      "verified_scope": "Verified the Creator dashboard on iPhone and the Education label, bio and resources link from a separate viewer on 2026-12-20. Verify publishing identity, collaboration and keyword reply routing before release."
     },
     "proposed_provider": "Direct platform APIs through Codex MCP",
     "connected": false,
