@@ -245,7 +245,14 @@
         "linked_instagram": "aiby.hammad",
         "instagram_business_account_id": "17841445779973363",
         "instagram_inbox_access": true,
-        "automatic_crossposting": "unverified"
+        "automatic_crossposting": {
+          "source": "aiby.hammad",
+          "reels": "always_share_selected",
+          "feed_posts": "always_share_selected",
+          "verified_in_app": "2026-12-20",
+          "first_live_receipt": null,
+          "duplicate_prevention": "Check the Facebook Page for published and scheduled matches. Use the single-post exception for repeats. Never submit an independent Facebook copy of a crosspost."
+        }
       },
       {
         "key": "instagram_new",
