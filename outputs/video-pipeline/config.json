@@ -91,13 +91,13 @@
     "instagram_native_reels": {
       "publisher": null,
       "collaborators": [],
-      "status": "profile_verified_release_pending",
+      "status": "page_connected_instagram_reply_authorization_pending",
       "verified_profile": "aiby.hammad",
       "profile_link": "https://withhammad.com/resources",
       "intended_collaborators": [
         "with.hammad"
       ],
-      "verified_scope": "Verified the Creator dashboard on iPhone and the Education label, bio and resources link from a separate viewer on 2026-12-20. Verify publishing identity, collaboration and keyword reply routing before release."
+      "verified_scope": "2026-12-20. Linked to With Hammad AI. Instagram now shows Digital creator. Check the Facebook Page for duplicates before sharing. Verify the reel, native sound, collaborator and reply routing before publication."
     },
     "proposed_provider": "Direct platform APIs through Codex MCP",
     "connected": false,
@@ -237,21 +237,25 @@
         "connection_status": "page_token_valid_can_publish",
         "provider": "graph_api_reels (app.publish_facebook)",
         "added": "2026-10-31",
-        "note": "Owner 2026-10-31: replaces the personal profile 100090938416059 for every new Facebook post. Not in a Business portfolio yet (portfolio Merciful Light is empty).",
+        "note": "Owner 2026-10-31: replaces the personal profile 100090938416059 for every new Facebook post. Managed in Hammad Yousuf | AI Agents & Claude Code.",
         "page_asset_id": "1394106800452348",
         "token_file": "work/.secrets/facebook-page-oauth.json",
         "note_2026_11_01": "Consent 2026-11-01 with pages_manage_posts (publish_video is not a valid scope under Facebook Login for Business). debug_token confirms the grant; token type PAGE, no expiry. Reels via app.publish_facebook; 13 posts queued 2-6 Nov.",
-        "identity_last_verified": "2026-11-01"
+        "identity_last_verified": "2026-12-20",
+        "linked_instagram": "aiby.hammad",
+        "instagram_business_account_id": "17841445779973363",
+        "instagram_inbox_access": true,
+        "automatic_crossposting": "unverified"
       },
       {
         "key": "instagram_new",
         "handle": "withhammad.ai",
-        "connection_status": "identity_and_scopes_verified",
+        "connection_status": "retired_do_not_use",
         "added": "2026-10-31",
         "note": "Owner created and linked it on 2026-10-31. Replaces @with.hammad and @hammadagentic.ai for new posts. Needs Instagram API token before automated posting; ManyChat not connected yet.",
         "account_type": "MEDIA_CREATOR",
         "category": "Digital creator",
-        "linked_page": "With Hammad AI (page asset 1394106800452348)",
+        "former_linked_page": "With Hammad AI (page asset 1394106800452348)",
         "business_portfolio": "Hammad Yousuf | AI Agents & Claude Code (1124153953688412)",
         "provider": "instagram_login_api",
         "ig_login_user_id": "30478611728406214",
@@ -269,7 +273,7 @@
         ],
         "dry_run_collabs_verified": "2026-10-31",
         "identity_last_verified": "2026-10-31",
-        "role": "main posting account (publish_reel IG_ACCOUNT)"
+        "role": "retired, never publish or reply from this account"
       }
     ],
     "provider_connection_verified": true,
@@ -422,6 +426,9 @@
       "callback": "https://withhammad.com/api/instagram/webhook"
     },
     "account": "withhammad.ai",
+    "account_status": "retired primary. Do not use for new Instagram releases.",
+    "pending_account": "aiby.hammad",
+    "pending_status": "No subscribed Instagram app on 2026-12-20. Verify distinct routing before release.",
     "token_scopes": [
       "instagram_business_basic",
       "instagram_business_content_publish",
