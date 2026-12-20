@@ -89,13 +89,13 @@
   },
   "publishing": {
     "instagram_native_reels": {
-      "publisher": "withhammadai",
-      "collaborators": [
-        "with.hammad",
-        "withhammad.ai"
+      "publisher": null,
+      "collaborators": [],
+      "status": "awaiting_verified_publisher",
+      "intended_collaborators": [
+        "with.hammad"
       ],
-      "profile_seen": "2026-12-14",
-      "verified_scope": "Native profile screen only. Verify both collaboration invitations in the reel editor before posting."
+      "verified_scope": "Both previous smaller accounts were renamed on 2026-12-20. Verify the new AI profile and reply routing before release."
     },
     "proposed_provider": "Direct platform APIs through Codex MCP",
     "connected": false,

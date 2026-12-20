@@ -1,3 +1,9 @@
+Current With Hammad workflow, 20 December 2026
+
+Start each new video with an original problem, specific demonstration and visual design. Use Hammad’s own background and palette. Keep the approved presenter, voice and real screen recordings.
+
+Before an Instagram release, check the current publisher in config.json and in the app. The former two-account publishing setup is retired. An empty publisher means the new AI profile is still unverified. Keep @with.hammad as the intended collaborator. Verify the destination, links and keyword replies before publishing an approved reel.
+
 HAMMAD VIDEO PIPELINE — INITIAL LOCAL SETUP
 
 Status: intake and readiness checker implemented. External production,
