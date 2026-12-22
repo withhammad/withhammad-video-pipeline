@@ -576,6 +576,27 @@
       "approved": "2026-11-17",
       "job": "b270e26281f7",
       "source": "competitor_watch"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhLZ3Ihse2j/",
+      "note": "NOCA and the disappearing Save button",
+      "added": "2026-12-22",
+      "status": "awaiting_approval",
+      "job": "wh-ash-2212/01-NOCA"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhNydHHRZuu/",
+      "note": "An after-hours call with two barbers named Sam",
+      "added": "2026-12-22",
+      "status": "awaiting_approval",
+      "job": "wh-ash-2212/02-CALL"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhOgkOVhXab/",
+      "note": "Claude Opus 5.6 effort and code benchmark costs",
+      "added": "2026-12-22",
+      "status": "awaiting_approval",
+      "job": "wh-ash-2212/03-OPUS"
     }
   ]
 }
