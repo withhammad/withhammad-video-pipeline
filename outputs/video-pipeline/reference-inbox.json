@@ -637,8 +637,8 @@
       "url": "https://www.instagram.com/reel/Dg2jWo_AgCn/",
       "note": "Owner 24 Dec evening. nick_saraev, 55 s: five free tools for Claude Code (Superpowers, OmniRoute, Graphify, Chrome DevTools MCP, MarkItDown), wheel that spins to each number, keyword CLAUDE. All five are real open-source projects (GitHub checked 24 Dec). Fix claims: '10x more powerful' has no source, OmniRoute 'almost unlimited usage' and '150 free providers' (its own page: 541 providers, 78 with free access). Not all five are plugins. Similar to Dfopgy7PtJL (same creator, five free plugins, job 3cb549450116), so compare the lists first and make one, not both. Needs its own keyword.",
       "added": "2026-12-24",
-      "status": "pending",
-      "job": null
+      "status": "awaiting_approval",
+      "job": "wh-spin-2412"
     },
     {
       "url": "https://www.instagram.com/reel/DhLrk6OB8to/",
