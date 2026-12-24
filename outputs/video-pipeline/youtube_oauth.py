@@ -12,7 +12,12 @@ ROOT = Path(__file__).resolve().parents[2]
 SECRET_DIR = ROOT / 'work/.secrets'
 CLIENT = json.loads((SECRET_DIR / 'youtube-client.json').read_text())['installed']
 REDIRECT = 'http://127.0.0.1:8765/youtube/callback'
-EXPECTED_CHANNEL = 'UCJtrEDGg1R3kNe7t7PQFiEw'
+# A second channel gets its own token file: set STUDIO_YOUTUBE_CHANNEL_ID and STUDIO_YOUTUBE_OAUTH_FILE together
+# (the same two names app.publish_youtube reads), so the default channel's token is never overwritten.
+EXPECTED_CHANNEL = os.environ.get('STUDIO_YOUTUBE_CHANNEL_ID', 'UCJtrEDGg1R3kNe7t7PQFiEw')
+TOKEN_FILE = Path(os.environ.get('STUDIO_YOUTUBE_OAUTH_FILE', str(SECRET_DIR / 'youtube-oauth.json')))
+if ('STUDIO_YOUTUBE_CHANNEL_ID' in os.environ) != ('STUDIO_YOUTUBE_OAUTH_FILE' in os.environ):
+    raise SystemExit('Set STUDIO_YOUTUBE_CHANNEL_ID and STUDIO_YOUTUBE_OAUTH_FILE together')
 STATE = secrets.token_urlsafe(32)
 SCOPES = ['https://www.googleapis.com/auth/youtube.readonly',
           'https://www.googleapis.com/auth/youtube.upload']
@@ -69,7 +74,7 @@ class Callback(BaseHTTPRequestHandler):
             record = {'refresh_token': token['refresh_token'], 'channel_id': item['id'],
                       'channel_title': item['snippet']['title'], 'client_file': str(SECRET_DIR / 'youtube-client.json'),
                       'scopes': SCOPES}
-            path = SECRET_DIR / 'youtube-oauth.json'
+            path = TOKEN_FILE
             fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
             with os.fdopen(fd, 'w') as output:
                 json.dump(record, output)
@@ -96,7 +101,10 @@ if __name__ == '__main__':
               'prompt': 'consent', 'state': STATE}
     server = HTTPServer(('127.0.0.1', 8765), Callback)
     print('Waiting for Google authorization in Chrome.', flush=True)
-    subprocess.run(['open', '-a', 'Google Chrome',
-                    'https://accounts.google.com/o/oauth2/v2/auth?' + urlencode(params)], check=True)
-    server.timeout = 180
+    url = 'https://accounts.google.com/o/oauth2/v2/auth?' + urlencode(params)
+    if '--print-url' in sys.argv:
+        print(url, flush=True)
+    else:
+        subprocess.run(['open', '-a', 'Google Chrome', url], check=True)
+    server.timeout = 600 if '--print-url' in sys.argv else 180
     server.handle_request()
