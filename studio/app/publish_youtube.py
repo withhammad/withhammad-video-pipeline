@@ -299,8 +299,9 @@ def validate_video(video_path, probe=None, *, long_form=False):
     if not videos:
         raise VideoValidationError('No video stream found')
     stream = videos[0]
-    if stream.get('codec_name') != 'h264':
-        raise VideoValidationError(f'Video codec is {stream.get("codec_name")}; expected h264')
+    codec = stream.get('codec_name')
+    if codec != 'h264' and not (long_form and codec == 'hevc'):
+        raise VideoValidationError(f'Video codec is {codec}; expected h264' + (' or hevc' if long_form else ''))
     if not audios:
         raise VideoValidationError('No audio track; expected the AAC voice-over')
     if audios[0].get('codec_name') != 'aac':
@@ -325,7 +326,7 @@ def validate_video(video_path, probe=None, *, long_form=False):
     if not long_form and duration > SHORTS_MAX_SECONDS:
         raise VideoValidationError(f'Video is {duration:.1f} s; YouTube Shorts allow at most {SHORTS_MAX_SECONDS:.0f} s')
     return {'path': str(path), 'size_bytes': size, 'duration_s': round(duration, 3), 'width': width, 'height': height,
-            'video_codec': 'h264', 'audio_codec': 'aac', 'fps': stream.get('r_frame_rate'),
+            'video_codec': codec, 'audio_codec': 'aac', 'fps': stream.get('r_frame_rate'),
             'container': fmt.get('format_name'), 'mime_type': VIDEO_MIME, 'sha256': _sha256(path)}
 
 

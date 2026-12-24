@@ -817,3 +817,10 @@ def test_long_video_accepts_landscape_and_preserves_normal_title(video):
     assert resource['snippet']['title'] == LESSON['captions']['youtube_title']
     with pytest.raises(yt.VideoValidationError, match='12 hours'):
         yt.validate_video(video, probe_result(format={'duration': '43201'}), long_form=True)
+
+
+def test_long_form_accepts_hevc_but_a_short_does_not(video):
+    info = probe_result(video={'codec_name': 'hevc', 'width': 3840, 'height': 2160}, format={'duration': '1800'})
+    assert yt.validate_video(video, info, long_form=True)['video_codec'] == 'hevc'
+    with pytest.raises(yt.VideoValidationError, match='expected h264$'):
+        yt.validate_video(video, probe_result(video={'codec_name': 'hevc'}))
