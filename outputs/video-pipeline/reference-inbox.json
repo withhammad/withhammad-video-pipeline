@@ -642,10 +642,10 @@
     },
     {
       "url": "https://www.instagram.com/reel/DhLrk6OB8to/",
-      "note": "Owner 24 Dec evening. nick_saraev, 42 s: Claude Certified Developer (CCDV-F) roadmap, keyword CLAUDE. Fix the main claim: the learning is free, the exam is not ($125 in several sources) and it is open only to organizations in the Claude Partner Network with a company email (Pearson VUE page checked 24 Dec; the network itself is free to join for organizations). freeCodeCamp course by Andrew Brown is real, 8 hours. Exam guide changed 7 Dec, so recheck the topic weights shown in the reference. We already have carousels ACADEMY (free courses) and CERT (Architect exam prep), so the angle is: free roadmap, plus the catch nobody mentions. Needs its own keyword and page.",
+      "note": "Owner 24 Dec evening. nick_saraev, 42 s: Claude Certified Developer (CCDV-F) roadmap, keyword CLAUDE. Fix the main claim: the learning is free, the exam is not ($125 in several sources) and it is open only to organizations in the Claude Partner Network with a company email (Pearson VUE page checked 24 Dec; the network itself is free to join for organizations). freeCodeCamp course by Andrew Brown is real, 6 h 57 min (not 8 hours). Exam guide changed 7 Dec, so recheck the topic weights shown in the reference. We already have carousels ACADEMY (free courses) and CERT (Architect exam prep), so the angle is: free roadmap, plus the catch nobody mentions. Needs its own keyword and page.",
       "added": "2026-12-24",
-      "status": "pending",
-      "job": null
+      "status": "queued",
+      "job": "wh-belt-2412"
     }
   ]
 }
