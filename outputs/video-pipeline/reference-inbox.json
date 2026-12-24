@@ -618,6 +618,20 @@
       "added": "2026-12-23",
       "status": "pending",
       "job": null
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhMN7nYsMki/",
+      "note": "Owner 24 Dec (share/GvNvVbGRh), make and schedule within 2 days. alok.ai_, 49 s: Meta's Muse agent in India. Keyword MUSE. Fix three claims: no waitlist loophole (Meta: iPhone and WhatsApp now, Android coming soon), no official 4 billion tokens, and Claude also does tasks.",
+      "added": "2026-12-24",
+      "status": "in_progress",
+      "job": "wh-muse-2412"
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dg0HWaoiixt/",
+      "note": "Owner 24 Dec (share/Gz7ZfQpsO), make and schedule within 2 days. alok.ai_, 22 s: free open-source swaps (Higgsfield to ComfyUI, Claude Code to opencode, ElevenLabs to Voicebox). Our REPO reel (job dfa218634321) already covered five open-source repos, so this one needs a new angle.",
+      "added": "2026-12-24",
+      "status": "in_progress",
+      "job": "wh-cook-2412"
     }
   ]
 }
