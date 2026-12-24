@@ -557,7 +557,7 @@
     ],
     "token_file": "work/.secrets/youtube-oauth-deenease.json",
     "connected": "2026-12-24",
-    "video_publish_tested": false,
+    "video_publish_tested": true,
     "note": "Separate from the default channel. Set STUDIO_YOUTUBE_CHANNEL_ID and STUDIO_YOUTUBE_OAUTH_FILE together. Upload, schedule, covers and subtitles only."
   }
 }
